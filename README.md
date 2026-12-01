@@ -92,5 +92,3 @@ Los proyectos están en fase de definición. Todavía no se han creado sus repos
 ## Criterio del laboratorio
 
 Cada demo debe responder a una pregunta técnica concreta, tener un alcance reducido y terminar con una nota sobre qué se ha aprendido, qué límites se han encontrado y qué cambiaría una versión de producción.
-# laboratorio-de-aprendizaje
-Laboratorio de proyectos pequeños para aprender arquitecturas, patrones y tecnologías.
