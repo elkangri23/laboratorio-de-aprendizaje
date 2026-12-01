@@ -4,24 +4,32 @@ Un espacio para probar arquitecturas, patrones y tipos de aplicación mediante p
 
 ## Proyectos
 
-| Proyecto | Qué queremos aprender | Brief |
+| Proyecto | Qué queremos aprender | Repositorio |
 |---|---|---|
-| App offline sincronizada | Arquitectura local-first, sincronización y conflictos | [README](01-app-offline-sincronizada/README.md) |
-| Sala de espera virtual | Colas, admisión, pruebas de carga y serverless/edge | [README](02-sala-de-espera-virtual/README.md) |
-| Chatarra espacial | Diseño de juego 2D y bucle de riesgo/recompensa | [README](03-chatarra-espacial/README.md) |
-| Mini central de energía | Telemetría, MQTT y visualización de eventos | [README](04-mini-central-energia/README.md) |
-| Bandeja de lectura | Extensiones de navegador y APIs WebExtensions | [README](05-bandeja-de-lectura/README.md) |
-| Almacén de movimientos | Event sourcing, replay y proyecciones | [README](06-almacen-de-movimientos/README.md) |
+| App offline sincronizada | Arquitectura local-first, sincronización y conflictos | [app-offline-sincronizada](https://github.com/elkangri23/app-offline-sincronizada) |
+| Sala de espera virtual | Colas, admisión, pruebas de carga y serverless/edge | [sala-de-espera-virtual](https://github.com/elkangri23/sala-de-espera-virtual) |
+| Chatarra espacial | Diseño de juego 2D y bucle de riesgo/recompensa | [chatarra-espacial](https://github.com/elkangri23/chatarra-espacial) |
+| Mini central de energía | Telemetría, MQTT y visualización de eventos | [mini-central-energia](https://github.com/elkangri23/mini-central-energia) |
+| Bandeja de lectura | Extensiones de navegador y APIs WebExtensions | [bandeja-de-lectura](https://github.com/elkangri23/bandeja-de-lectura) |
+| Almacén de movimientos | Event sourcing, replay y proyecciones | [almacen-de-movimientos](https://github.com/elkangri23/almacen-de-movimientos) |
 
-## Estructura
+Cada repositorio incluye un `README.md` con el brief: de qué va, qué queremos aprender, cómo lo desarrollaríamos y cuándo lo consideraremos terminado.
 
-Cada carpeta contiene el brief detallado del proyecto: de qué va, por qué lo hacemos, qué queremos aprender, cómo lo desarrollaríamos y cuándo lo consideraremos terminado.
+## Descargar el laboratorio completo
 
-La estructura actual guarda los briefs dentro de este repositorio. Cuando empecemos a implementar los proyectos, cada uno podrá convertirse en un repositorio independiente y enlazarse aquí como submódulo. Así se podrá trabajar en un proyecto por separado o clonar el laboratorio completo junto con sus módulos:
+Clona el repositorio principal junto con sus submódulos:
 
 ```bash
 git clone --recurse-submodules https://github.com/elkangri23/laboratorio-de-aprendizaje.git
 ```
+
+Si ya clonaste el repositorio principal sin los proyectos, inicializa los submódulos así:
+
+```bash
+git submodule update --init --recursive
+```
+
+Cada módulo también se puede clonar y trabajar por separado desde su enlace.
 
 ## Criterio del laboratorio
 
