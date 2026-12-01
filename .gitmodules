@@ -1,0 +1,18 @@
+[submodule "01-app-offline-sincronizada"]
+	path = 01-app-offline-sincronizada
+	url = https://github.com/elkangri23/app-offline-sincronizada.git
+[submodule "02-sala-de-espera-virtual"]
+	path = 02-sala-de-espera-virtual
+	url = https://github.com/elkangri23/sala-de-espera-virtual.git
+[submodule "03-chatarra-espacial"]
+	path = 03-chatarra-espacial
+	url = https://github.com/elkangri23/chatarra-espacial.git
+[submodule "04-mini-central-energia"]
+	path = 04-mini-central-energia
+	url = https://github.com/elkangri23/mini-central-energia.git
+[submodule "05-bandeja-de-lectura"]
+	path = 05-bandeja-de-lectura
+	url = https://github.com/elkangri23/bandeja-de-lectura.git
+[submodule "06-almacen-de-movimientos"]
+	path = 06-almacen-de-movimientos
+	url = https://github.com/elkangri23/almacen-de-movimientos.git
